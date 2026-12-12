@@ -8,3 +8,5 @@
 #    - "Hoy es: (fecha y hora de la realización de la tarea)" # TODO: Revisar qué maneras existen de 
                                                                 # poder imprimir la fecha y hora actual en Python.
 # 4) Commitearlo y pushearlo antes ANTES DEL SÁBADO 12/12 A LAS 19:00hs. PONER COMENTARIO RAZONABLE!
+
+print("Estoy aprendiendo GIT!!!!")
