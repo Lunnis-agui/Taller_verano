@@ -4,3 +4,5 @@ num = 12345
 can = len(str(abs(num)))
 
 print("la cantidad de digitos es: ", can)
+
+# Martu: Genial!!
