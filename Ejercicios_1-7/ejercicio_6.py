@@ -3,3 +3,5 @@
 lista = [1, 2, 3, 4, 5]
 
 print(lista[::-1])
+
+# Martu: Excelente!! También podés investigar si existe un método específico de listas para invertirlas...

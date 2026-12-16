@@ -6,3 +6,6 @@ if len(lista) > 1:
     lista = lista[1:] + lista[:1]
 
 print(lista)
+
+# Martu: Muy bien resuelto :). Sumar las listas es una buena manera de resolver el problema, pero te invito a 
+# investigar los métodos pop() y append() para llegar al mismo resultado (son MUY útiles).

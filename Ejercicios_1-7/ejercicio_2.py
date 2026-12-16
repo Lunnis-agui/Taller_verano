@@ -1,6 +1,8 @@
 #Dada una cadena, imprimir la primer palabra (la cadena sólo contiene letras y espacios)
-cad= "Hola mundo desde Python"
+cad= "Hooola mundo desde Python"
 
 pos= cad.index(" ")
 
 print(cad[:pos])
+
+# Martu: Perfecto!! Te invito a que intentes resolverlo usando split() en lugar de index() :)
