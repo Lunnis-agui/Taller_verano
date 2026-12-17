@@ -12,10 +12,12 @@
 # VERSION CON BONUS
 
 lista = [4, 8, 3, 2, 7, 5]
-elem = 7
+elem = 8
 
 if elem in lista:
     pos = lista.index(elem)
     print(lista[pos:])
 else:
     print("el elemento no existe en la lista")
+
+# Martu: Excelente!!
