@@ -9,4 +9,5 @@ else:
         cantidad_ceros += 1
         valor //= 10
 print(cantidad_ceros)
- 
+
+ # Gonzalo: OK!
