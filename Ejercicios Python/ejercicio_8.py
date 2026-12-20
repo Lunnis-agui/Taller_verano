@@ -4,3 +4,5 @@ cadena = str(valor)
 digito_mayor = max(cadena)
 
 print("El dígito mayor es:", digito_mayor)
+
+# Martu: Excelente!

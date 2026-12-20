@@ -4,7 +4,7 @@
 #- Los tres caracteres centrales son diferentes entre sí.
 #Ejemplo: "ABC123CBA" → True.
  #Ejemplo: "ABC121CBA" → False.
-cad = "sol456los"
+cad = "sol435loz"
 
 lon = len(cad) == 9
 
@@ -18,3 +18,5 @@ dist = (cen[0] != cen[1] and cen[1] != cen[2] and cen[0] != cen[2])
 res = lon and sim and dist
 
 print(res)
+
+# Martu: Muy bien!

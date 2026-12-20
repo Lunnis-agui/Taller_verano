@@ -8,7 +8,7 @@
 #Resultado: 5 en total, 2 en ambas y 3 en una sola.
 
 natacion = ["Iron Man", "Thor", "Hulk", "Iron Man", "Black Widow"]
-atletismo = ["Hulk", "Loki", "Captain America", "Thor", "Hawkeye"]
+atletismo = ["Hulk", "Loki", "Captain America", "Hawkeye"]
 
 set_nat = set(natacion)
 set_atl = set(atletismo)
@@ -20,3 +20,5 @@ una = set_nat ^ set_atl
 print("Participantes distintos en total:", len(tot))
 print("Participantes en ambas competencias:", len(amb))
 print("Participantes en una sola competencia:", len(una))
+
+# Martu: Excelente!!!!

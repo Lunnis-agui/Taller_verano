@@ -5,3 +5,5 @@ if len(texto_ingresado) >= 6:
     print("Longitud válida")
 else:
     print("Longitud inválida")
+
+# Martu: Muy bien!

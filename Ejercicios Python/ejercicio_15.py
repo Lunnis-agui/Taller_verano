@@ -8,12 +8,12 @@
 
 terreno = {   (0, 0): "libre", (1, 0): "obstaculo",  (2, 0): "libre",  (0, 1): "victima",   (1, 1): "libre",   (2, 1): "libre"}
 
-x, y = 1, 1
+x, y = 0, 0
 dx, dy = 1, 0
 
 dest = (x + dx, y + dy)
 
-cont = terreno.get(dest, "desconocido")
+cont = terreno.get(dest, "desconocido") # Martu: muy bien poniendo un valor por defecto! :)
 
 expl = dest in terreno
 avanza = expl and cont != "obstaculo"
@@ -22,3 +22,4 @@ print("Destino:", dest)
 print("Zona explorada:", expl)
 print("Puede desplazarse:", avanza)
 
+# Martu: Impecable

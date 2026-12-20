@@ -2,7 +2,7 @@
 #A partir de la cadena cifrada, reconstruir la cadena original. Debe funcionar tanto para cadenas de longitud par como impar.
 #Ejemplo: "ABCDEFG" → "ACEGBDF" → "ABCDEFG"
 
-cad = "PROGRAMACIONPYTHON"
+cad = "holaa"
 
 par = cad[::2]
 impar = cad[1::2]
@@ -23,3 +23,5 @@ if len(par_rec) > len(impar_rec):
     orig += par_rec[-1]
 
 print("Cadena original:", orig)
+
+# Martu: Perfecto! :)

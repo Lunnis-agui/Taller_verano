@@ -6,3 +6,5 @@ pos = 3
 res = val[pos:] + val[:pos]
 
 print(res)
+
+# Martu: Muy bien!
