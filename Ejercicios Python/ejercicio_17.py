@@ -16,3 +16,6 @@ print("diferencias:", diferencias)
 # append(dif) para ir agregando cada resultado a medida que se calcula.
 # El for, el if y el while ya los había visto en clases de programación,
 # así que esa parte no me resultó nueva.
+
+# Martu: Muy bien resuelto!! Lo que te tiró Charlie está perfecto, pensá que, casi siempre, vas a tener que guardar en
+# variables las operaciones que vayas realizando :)
