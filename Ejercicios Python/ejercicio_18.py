@@ -29,3 +29,4 @@ intentos += 1
 
 print("lo adivinaste con", intentos, "intentos.")
 
+# Martu: Genial!
