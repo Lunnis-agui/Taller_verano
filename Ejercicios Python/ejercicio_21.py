@@ -45,3 +45,12 @@ for i in range(20):
 #las distintas posibilidades para entender bien que hacia el robot
 #Si parece muy proligo le pido aveces a charlie que me ordene el codigo 
 #Tengo miedo siento que el simulador cada vez esta mas cerca D:
+
+# Martu: Muy bien!! El ejercicio quedó bastante ordenadito. Yo, personalmente, hubiera hecho: 
+# 1) Verificar si hay obstáculo adelante primero (if principal)
+# 2) Si no hay obstáculo adelante, avanzo
+# 3) Si tengo obstáculos adelante, evalúo los lados (else principal)
+# 4) Si tengo por lo menos un lado libre, evalúo cada uno (if, else) y elijo dónde ir (if dentro del else principal)
+# 5) Si no tengo lados libres, retrocedo (else dentro del else principal)
+# Con respecto al simulador, no te preocupes!!! Sé de primera mano que al principio es difícil entenderlo, por eso los vamos
+# a acompañar en lo que ustedes necesiten. Con práctica, le van a poder agarrar la mano al simulador!!!! :)
