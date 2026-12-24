@@ -1,6 +1,6 @@
 #17. Diferencias entre mediciones
 #Dada una lista de mediciones de distancia realizadas por un robot, generar una nueva lista que contenga las diferencias entre cada medición y la anterior.
-mediciones = [100, 85, 70, 75, 50]
+mediciones = [115, 75, 41, 79, 53]
 diferencias = []
 
 
