@@ -1,5 +1,6 @@
 #21. Decisiones de un robot
 #Un robot tiene tres sensores de distancia: uno frontal, uno izquierdo y uno derecho. Un obstáculo se considera cercano cuando está a menos de 20 cm.
+import random 
 # Repetimos 20 veces para ver qué hace el robot en cada caso.
 for i in range(20):
     # Le damos una distancia random a cada sensor.
@@ -41,5 +42,6 @@ for i in range(20):
           "cm ->", accion)
 
 #Me maree un poco con tantas condiciones y tuve que ir probando
-#las distintas posibilidades para entender bien que hacia el robot.
+#las distintas posibilidades para entender bien que hacia el robot
+#Si parece muy proligo le pido aveces a charlie que me ordene el codigo 
 #Tengo miedo siento que el simulador cada vez esta mas cerca D:
