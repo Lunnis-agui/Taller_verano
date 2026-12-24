@@ -4,7 +4,8 @@
 #- Si es impar, multiplicarlo por 3 y sumarle 1.
 #- Terminar cuando el número llegue a 1.
 #Imprimir los valores obtenidos y la cantidad de operaciones realizadas
-num = int(input(" Ingresá un número entero positivo: "))
+num = int(input(" ingresa" \
+" un numero entero positivo: "))
 
 
 while num <= 0: # Validamos que el número inicial sea positivo.
