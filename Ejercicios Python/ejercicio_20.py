@@ -6,7 +6,6 @@
 #- Forman un triángulo escaleno.
 #Recordar que cada lado debe ser menor que la suma de los otros dos y mayor que cero.
 
-# 20. Clasificación de triángulos
 # Pedimos las longitudes de los tres lados.
 lado1 = float(input(" Ingresá el primer lado: "))
 lado2 = float(input("Ingresá el segundo lado: "))
@@ -27,4 +26,4 @@ else: # no hay lados iguales, el triángulo es escaleno.
 # Charlie me explicó el funcionamiento de "elif", ya que no tenía del todo claro
 # cómo se utilizaba ni cuál era su diferencia con "if" y "else".
 # Con su explicación pude comprender mejor cómo evaluar varias condiciones
-# de manera ordenada sin tener que utilizar varios if independientes.
+# de manera ordenada sin tener que utilizar varios if independientes. Ademas de que charlie me ayudo a ordenar un poco el codigo porque el mio era un desastre.
