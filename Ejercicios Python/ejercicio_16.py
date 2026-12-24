@@ -8,5 +8,5 @@ analisis = {} # creamos un diccionario vacio para guardar palabra y cantidad de 
 for palabra in palabras: # recorremos cada palabra de la lista.
     analisis[palabra] = len(palabra)
 
-print("16. Cantidad de letras:", analisis)
+print("cantidad de letras:", analisis)
 
