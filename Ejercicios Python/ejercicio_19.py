@@ -27,3 +27,5 @@ while num != 1: # aplicamos las reglas hasta que el valor llegue a 1.
 
 print("secuencia:", " -> ".join(str(valor) for valor in secuencia))
 print("cantidad de operaciones:", ops)
+
+# Martu: Excelente!!!

@@ -27,3 +27,7 @@ else: # no hay lados iguales, el triángulo es escaleno.
 # cómo se utilizaba ni cuál era su diferencia con "if" y "else".
 # Con su explicación pude comprender mejor cómo evaluar varias condiciones
 # de manera ordenada sin tener que utilizar varios if independientes. Ademas de que charlie me ayudo a ordenar un poco el codigo porque el mio era un desastre.
+
+# Martu: Muy bien resuelto! Quizás, lo más complejo del ejercicio es la condición inicial (es la que más datos toma), por eso es importante entender
+# el uso del "elif" y también de entender la anidación de condiciones. Por ejemplo, ¿cómo simplificarías la condición inicial para que sea más clara 
+# y fácil de leer? Te lo dejo como TODO :)
