@@ -13,5 +13,7 @@ def segunda_vez(c1, c2):
     return None
 
 
-print(segunda_vez("esto es una estatua", "st"))
+print(segunda_vez("esto es una estatua", "es"))
 print(segunda_vez("esto es una estatua", "una"))
+
+# Martu: Excelente!
