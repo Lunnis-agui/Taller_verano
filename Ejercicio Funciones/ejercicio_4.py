@@ -2,7 +2,6 @@
 #  "esto es ejemplo"->"Esto es ejemplo."
 def formato_correcto(cadena):
     cadena = cadena.capitalize() #segun chatgpt capitalize() pone la primera letra en mayúscula
-
     if cadena[-1] != ".":
         cadena = cadena + "."
 
