@@ -15,3 +15,5 @@ def dividir_cadena(cadena):
 
 print(dividir_cadena("auto")) #ejemplo de par
 print(dividir_cadena("par")) #ejemplo de impar
+
+# Martu: Muy bien!

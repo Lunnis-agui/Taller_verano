@@ -24,4 +24,6 @@ productos = [
     {"prod": "carne", "pre": 300}
 ]
 
-print(masCaros(2, productos))
+print(masCaros(3, productos))
+
+# Martu: Impecable!!

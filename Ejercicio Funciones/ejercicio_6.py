@@ -10,3 +10,6 @@ def contar_digitos(cadena):
 
 
 print(contar_digitos("aca tenemos 2 dígitos"))
+
+# Martu: Excelente!!!! También existe la función isdigit() de Python que puede simplificar este código, pero así está 
+# perfecto!
