@@ -10,3 +10,5 @@ def formato_correcto(cadena):
 
 print(formato_correcto("esto es ejemplo"))
 print(formato_correcto("harry potter."))
+
+# Martu: Muy bien! Como TODO, podrías intentar manejar los casos en los que la cadena esté vacía.
