@@ -26,10 +26,13 @@ class RobotLucha:
 
 
 r1 = RobotLucha(8)
-r2 = RobotLucha(5)
+r2 = RobotLucha(8)
 
 print(r1.fuerza)       
 print(r2.fuerza)       
 print(r1.luchar(r2))  
 print(r1.fuerza)       
-print(r2.vivo)      
+print(r2.vivo)     
+print(r1.vivo)
+
+# Martu: Bien!! Como TODO bonus, podrías hacer que, en caso de empate, ambos robots pierdan fuerza, mueran, etc.
