@@ -35,4 +35,4 @@ print(r1.fuerza)
 print(r2.vivo)     
 print(r1.vivo)
 
-# Martu: Rehacer. Hacer que la fuerza se reduzca también en caso de perder.
+# Martu: Muy bien!! Te recomiendo hacer que la fuerza se reduzca también en caso de perder.
