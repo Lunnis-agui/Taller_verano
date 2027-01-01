@@ -1,3 +1,24 @@
+
+#6. *Perros que comen, juegan y duermen*
+
+#Continuar con la clase Perro del ejercicio 5 (pero hacerlo en otro archivo!).
+
+#a) Agregar dos atributos con valores entre 0 y 5: hambre, que arranca en 3 (0 es no hambriento, 5 es muy hambriento), y energia, que 
+#arranca en 5. Ninguno puede salirse de ese rango en ningún momento.
+
+#b) Crear el método alimentar(cantidad), que disminuye el hambre en esa cantidad y devuelve la comida que sobró. Si el hambre queda 
+#en 0, imprime el nombre y "Estoy lleno!".
+
+#c) Crear el método puedeJugar(), que devuelve True si tiene al menos 2 de energía y su hambre es menor a 5. Si no, devuelve False.
+
+#d) Crear el método jugar(otroPerro). Si los dos pueden jugar, cada uno pierde 2 de energía y suma 1 de hambre, y el método 
+#devuelve True. Si alguno no puede, o si es el mismo perro, no cambia nada y devuelve False.
+
+#e) Crear el método dormir(), que lleva la energía a 5 y suma 1 de hambre.
+
+#f) Fuera de la clase, crear la función repartirComida(perros, porciones), que recibe una lista de perros y una 
+#cantidad de porciones. Las reparte de a una, siempre al perro que tenga más hambre en ese momento (si hay empate, al que está 
+#primero en la lista). Termina cuando no quedan porciones o cuando nadie tiene hambre, y devuelve las porciones que sobraron.
 class Perro:
     vacunasObligatorias = ["rabia", "moquillo", "parvovirus"]
 
