@@ -37,3 +37,5 @@ perro1.alimentar(1)
 print(perro1.hambre)
 perro1.alimentar(2)
 print(perro1.hambre)
+
+# Martu: Muy bien!!
